@@ -14,8 +14,7 @@ A fórmula do QI estimado dá 1 ponto por acerto, um bônus de rapidez de até 0
 | Arquivo | Descrição |
 |---|---|
 | [`documentos/relatorio-final-AF.pdf`](documentos/relatorio-final-AF.pdf) | Relatório final (Avaliação Final) no padrão ABNT/Facens |
-| [`documentos/apresentacao-AC2.pdf`](documentos/apresentacao-AC2.pdf) | Apresentação da AC2 |
-| [`documentos/anexo-tecnico-AC2.pdf`](documentos/anexo-tecnico-AC2.pdf) | Anexo técnico com o código detalhado |
+| [`apresentacao-AC2`](apresentacao-AC2) | Os três arquivos de slides da AC2: versão revisada, versão no modelo da disciplina e anexo técnico |
 | [`documentos/questoes-e-resolucoes.pdf`](documentos/questoes-e-resolucoes.pdf) | As 34 questões com as resoluções |
 | [`prototipos-stitch`](prototipos-stitch) | Telas prototipadas no Google Stitch e o sistema de design |
 | [`dados/Formula_QI_NeuroMetric.xlsx`](dados/Formula_QI_NeuroMetric.xlsx) | Planilha da fórmula inicial do QI estimado |
