@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<!-- Exemplo prático — Aula 08: JavaScript externo e manipulação do DOM -->
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exemplo — JavaScript</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 640px; margin: 0 auto; padding: 20px; }
+    button { padding: 8px 16px; margin: 4px 4px 4px 0; cursor: pointer; }
+    .ativo { background: #3B82F6; color: #fff; }
+  </style>
+  <!-- JavaScript externo; defer espera o HTML carregar -->
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <h1>JavaScript na prática</h1>
+  <p>Abra o console do navegador (F12) para ver os exemplos de variáveis, operadores, condicionais, repetições, funções, arrays e objetos.</p>
+
+  <h2>DOM</h2>
+  <button id="botao">Alterar texto</button>
+  <p id="mensagem">Texto original.</p>
+
+  <button id="tema">Alternar classe</button>
+
+  <h2>Média das notas</h2>
+  <input id="nota1" type="number" value="8"> <input id="nota2" type="number" value="7">
+  <button id="calcular">Calcular</button>
+  <p id="resultado"></p>
+
+  <h2>Lista dinâmica</h2>
+  <input id="novoItem" placeholder="Novo item"> <button id="adicionar">Adicionar</button>
+  <ul id="lista"></ul>
+</body>
+</html>
