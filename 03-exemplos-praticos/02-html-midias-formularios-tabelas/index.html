@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<!-- Exemplo prático — Aula 04: mídias, formulário, links, listas e tabela -->
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exemplo — Mídias e formulários</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 760px; margin: 0 auto; padding: 20px; }
+    table { border-collapse: collapse; }
+    th, td { border: 1px solid #94A3B8; padding: 6px 12px; }
+    .destaque { background: #FEF9C3; padding: 4px; }
+    label { display: block; margin-top: 8px; }
+  </style>
+</head>
+<body>
+  <h1>Mídias em HTML</h1>
+
+  <!-- Imagem: src e alt são obrigatórios; definindo só width, a altura se ajusta -->
+  <img src="../../02-atividades/atividade-04-midias-html/img.jpg" alt="Imagem de exemplo da atividade 04" width="240">
+
+  <!-- Vídeo com controles (play, pausa, volume) -->
+  <video src="../../02-atividades/atividade-04-midias-html/Squirrel.mp4" controls width="320"></video>
+
+  <!-- Áudio com duas fontes para compatibilidade entre navegadores -->
+  <audio controls>
+    <source src="../../02-atividades/atividade-04-midias-html/audiomp3.mpeg" type="audio/mpeg">
+    <source src="../../02-atividades/atividade-04-midias-html/leão2.ogg" type="audio/ogg">
+    Seu navegador não suporta áudio.
+  </audio>
+
+  <h2>Formulário</h2>
+  <form action="#" method="post">
+    <label for="nome">Nome</label>
+    <input type="text" id="nome" name="nome" required>
+    <label for="email">E-mail</label>
+    <input type="email" id="email" name="email" required>
+    <label for="mensagem">Mensagem</label>
+    <textarea id="mensagem" name="mensagem"></textarea>
+    <p><input type="submit" value="Enviar"></p>
+  </form>
+
+  <h2>Links</h2>
+  <p>
+    <a href="https://www.google.com">Link de texto</a> |
+    <a href="https://developer.mozilla.org/pt-BR/" target="_blank" rel="noopener">Abre em nova aba</a>
+  </p>
+
+  <h2>Listas</h2>
+  <ol><li>Passo 1</li><li>Passo 2</li><li>Passo 3</li></ol>
+  <ul><li>Item A</li><li>Item B</li><li>Item C</li></ul>
+
+  <h2>Tabela</h2>
+  <table>
+    <thead><tr><th>Tag</th><th>Uso</th><th>Fecha?</th></tr></thead>
+    <tbody>
+      <tr><td>&lt;img&gt;</td><td>Imagem</td><td>Não</td></tr>
+      <tr><td>&lt;video&gt;</td><td>Vídeo</td><td>Sim</td></tr>
+    </tbody>
+  </table>
+
+  <!-- id: elemento único; class: grupo de elementos -->
+  <p id="introducao">Parágrafo com id único.</p>
+  <p class="destaque">Parágrafo com a classe "destaque".</p>
+  <p class="destaque">Outro parágrafo com a mesma classe.</p>
+</body>
+</html>

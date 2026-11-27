@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<!-- Exemplo prático — Aula 03: estrutura básica e tags semânticas do HTML5 -->
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exemplo — Estrutura semântica</title>
+  <style>
+    /* CSS mínimo só para enxergar as regiões da página */
+    body { font-family: Arial, sans-serif; margin: 0; }
+    header, nav, main, aside, footer { padding: 12px 20px; }
+    header { background: #DBEAFE; }
+    nav { background: #EFF6FF; }
+    aside { background: #F1F5F9; }
+    footer { background: #1E293B; color: #fff; text-align: center; }
+    .centro { text-align: center; }
+    .justificado { text-align: justify; }
+  </style>
+</head>
+<body>
+  <!-- Cabeçalho da página: um único h1 -->
+  <header>
+    <h1 class="centro">Meu Blog</h1>
+    <h2>Subtítulo (h2)</h2>
+    <h3>Seção (h3)</h3>
+  </header>
+
+  <!-- Menu de navegação com âncoras para as seções -->
+  <nav>
+    <a href="#posts">Posts</a> |
+    <a href="#lateral">Lateral</a> |
+    <a href="#rodape">Rodapé</a>
+  </nav>
+
+  <main>
+    <!-- section agrupa conteúdo de um mesmo tema -->
+    <section id="posts">
+      <!-- article é independente: faz sentido sozinho -->
+      <article class="post">
+        <header>
+          <h2>Primeiro post</h2>
+        </header>
+        <p>
+          Texto com <strong>negrito</strong>, <em>itálico</em>,
+          <span style="text-decoration: underline;">sublinhado</span>,
+          <span style="text-decoration: line-through;">riscado</span>,
+          H<sub>2</sub>O e x<sup>2</sup>.
+        </p>
+        <p class="justificado">
+          Parágrafo justificado.<br>
+          Esta linha vem depois de uma quebra de linha (br).
+        </p>
+      </article>
+    </section>
+  </main>
+
+  <!-- aside: conteúdo relacionado, fora do fluxo principal -->
+  <aside id="lateral">
+    <h3>Conteúdo relacionado</h3>
+    <p>Links e notas complementares.</p>
+  </aside>
+
+  <footer id="rodape">
+    <p>&copy; 2026 — Exemplo didático de HTML</p>
+  </footer>
+</body>
+</html>
