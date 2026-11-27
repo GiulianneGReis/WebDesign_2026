@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<!-- Exemplo prático — Aula 05: <head> otimizado para SEO -->
+<html lang="pt-BR"> <!-- idioma: ajuda buscadores e leitores de tela -->
+<head>
+  <meta charset="UTF-8">
+  <!-- viewport: escala correta no celular (responsividade conta no ranking) -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- título único, com até ~60 caracteres -->
+  <title>NeuroMetric — Teste cognitivo gratuito em português</title>
+
+  <!-- descrição clara, com até ~155 caracteres -->
+  <meta name="description" content="Teste gratuito com 34 questões de raciocínio, memória e lógica. Veja seu desempenho, gráficos e a revisão comentada de cada questão.">
+
+  <!-- canonical: evita conteúdo duplicado -->
+  <link rel="canonical" href="https://neurometric-webdesign.vercel.app/">
+
+  <!-- indexação permitida (o padrão); use noindex só onde for necessário -->
+  <meta name="robots" content="index, follow">
+
+  <!-- dados estruturados em JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "NeuroMetric",
+    "applicationCategory": "EducationalApplication",
+    "inLanguage": "pt-BR",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "BRL" }
+  }
+  </script>
+</head>
+<body>
+  <header>
+    <!-- um único h1, descrevendo o assunto da página -->
+    <h1>NeuroMetric — Cognitive Lab</h1>
+    <nav>
+      <!-- links descritivos, nada de "clique aqui" -->
+      <a href="#como-funciona">Como funciona o teste</a>
+    </nav>
+  </header>
+  <main>
+    <section id="como-funciona">
+      <h2>Como funciona o teste</h2>
+      <p>São 34 questões com cronômetro e resultado ao final.</p>
+      <!-- alt descritivo e dimensões definidas evitam "pulos" no layout -->
+      <img src="https://neurometric-webdesign.vercel.app/imagens/logo.png" alt="Logotipo do NeuroMetric" width="120" height="120">
+    </section>
+  </main>
+  <footer>
+    <p>Projeto acadêmico — Facens, 2026</p>
+  </footer>
+</body>
+</html>

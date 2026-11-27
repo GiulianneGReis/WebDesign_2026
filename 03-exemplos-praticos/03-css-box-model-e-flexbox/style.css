@@ -1,0 +1,64 @@
+/* Exemplo prático — Box Model e Flexbox */
+
+/* Paleta em variáveis: trocar uma cor aqui muda o site todo */
+:root {
+  --azul: #3B82F6;
+  --roxo: #6C5BFA;
+  --fundo: #F8FAFC;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: var(--fundo);
+  margin: 0;
+  padding: 20px;
+}
+
+/* ---------- Box Model ---------- */
+.caixa {
+  width: 260px;              /* content */
+  padding: 20px;             /* espaço interno */
+  border: 4px solid var(--azul);
+  margin: 24px;              /* espaço externo */
+  background: #fff;
+  box-sizing: border-box;    /* width passa a incluir padding e borda */
+}
+
+/* ---------- Flexbox ---------- */
+.linha {
+  display: flex;             /* ativa o Flexbox no contêiner */
+  flex-direction: row;       /* itens lado a lado */
+  background: #E2E8F0;
+  padding: 10px;
+  margin-bottom: 16px;
+}
+.entre { justify-content: space-between; }
+.centro { justify-content: center; align-items: center; }
+.alto { height: 140px; }
+
+.item {
+  background: var(--azul);
+  color: #fff;
+  padding: 12px 20px;
+  border-radius: 8px;
+}
+
+.cartoes {
+  display: flex;
+  flex-wrap: wrap;           /* deixa os itens descerem de linha */
+  gap: 12px;                 /* espaço entre os itens */
+}
+.cartao {
+  flex: 1 1 160px;           /* cresce, encolhe, base de 160px */
+  background: var(--roxo);
+  color: #fff;
+  padding: 30px;
+  text-align: center;
+  border-radius: 12px;
+}
+
+/* ---------- Responsividade ---------- */
+@media (max-width: 640px) {
+  .linha { flex-direction: column; align-items: stretch; }
+  .caixa { width: 100%; margin: 0 0 16px; }
+}

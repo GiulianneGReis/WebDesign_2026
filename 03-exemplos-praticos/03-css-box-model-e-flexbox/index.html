@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<!-- Exemplo prático — Aulas 06 e 07: CSS externo, Box Model e Flexbox -->
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exemplo — Box Model e Flexbox</title>
+  <!-- CSS externo: a forma recomendada -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Box Model</h1>
+  <div class="caixa">content + padding + border + margin</div>
+
+  <h1>Flexbox</h1>
+  <h2>justify-content: space-between</h2>
+  <div class="linha entre">
+    <div class="item">1</div><div class="item">2</div><div class="item">3</div>
+  </div>
+
+  <h2>Centralizar na horizontal e na vertical</h2>
+  <div class="linha centro alto">
+    <div class="item">centro</div>
+  </div>
+
+  <h2>Cartões que quebram linha (flex-wrap + gap)</h2>
+  <div class="cartoes">
+    <div class="cartao">A</div><div class="cartao">B</div><div class="cartao">C</div>
+    <div class="cartao">D</div><div class="cartao">E</div><div class="cartao">F</div>
+  </div>
+</body>
+</html>
