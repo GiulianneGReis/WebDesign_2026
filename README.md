@@ -46,11 +46,6 @@ HTML5 · CSS3 · JavaScript · Git · GitHub · Vercel · VS Code · Chart.js ·
 
 Os *commits* seguem o **Versionamento Semântico** visto na [Aula 02](01-aulas/aula-02-introducao-e-controle-de-versoes): `MAJOR.MINOR.PATCH - Classificação: descrição` (ex.: `0.4.0 - New Feature: adiciona a aula 03`). Cada versão tem uma *tag* no repositório.
 
-## Integrantes do grupo
+## Autora
 
-- Arthur Brisotti Bertanha
-- Felipe Pedro Tateyama
-- Giulianne Garcia dos Reis
-- Lucas Yudi Nunes Shimada
-- Samuel Ferraz Gurizam
-- Thiago Vinícius Silva Santos
+Giulianne Garcia dos Reis — Engenharia da Computação, Facens

@@ -1,6 +1,6 @@
 # Atividades
 
-Atividades práticas entregues em grupo ao longo do semestre. Cada pasta tem um README com o enunciado resumido, o código-fonte (quando houver) e o relatório entregue.
+Atividades práticas entregues ao longo do semestre. Cada pasta tem um README com o enunciado resumido, o código-fonte (quando houver) e o relatório entregue.
 
 | Atividade | Aula | Tema |
 |---|---|---|
