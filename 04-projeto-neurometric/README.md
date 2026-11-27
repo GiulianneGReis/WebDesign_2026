@@ -18,3 +18,6 @@ A fórmula do QI estimado dá 1 ponto por acerto, um bônus de rapidez de até 0
 | [`documentos/anexo-tecnico-AC2.pdf`](documentos/anexo-tecnico-AC2.pdf) | Anexo técnico com o código detalhado |
 | [`documentos/questoes-e-resolucoes.pdf`](documentos/questoes-e-resolucoes.pdf) | As 34 questões com as resoluções |
 | [`prototipos-stitch`](prototipos-stitch) | Telas prototipadas no Google Stitch e o sistema de design |
+| [`dados/Formula_QI_NeuroMetric.xlsx`](dados/Formula_QI_NeuroMetric.xlsx) | Planilha da fórmula inicial do QI estimado |
+| [`dados/Recalibracao_QI_NeuroMetric.xlsx`](dados/Recalibracao_QI_NeuroMetric.xlsx) | Recalibração com os resultados anônimos dos participantes |
+| [`dados/banco_300_questoes_QI.json`](dados/banco_300_questoes_QI.json) | Banco de 300 questões da primeira versão do teste |
